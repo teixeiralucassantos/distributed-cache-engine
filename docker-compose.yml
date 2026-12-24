@@ -1,0 +1,8 @@
+services:
+  cache-engine:
+    build: .
+    ports:
+      - "8006:8006"
+    environment:
+      - CACHE_CAPACITY=1000
+      - CACHE_POLICY=lru
